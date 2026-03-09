@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BEIN SPORTS 1HD" channel-id="1" tvg-logo="http://192.168.37.2/uploads/bein1.png",BEIN SPORTS 1HD
+http://tv.neon-iq.com/Sport1/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 2HD" channel-id="2" tvg-logo="http://192.168.37.2/uploads/bein2.png",BEIN SPORTS 2HD
+http://tv.neon-iq.com/Sport2/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 3HD" channel-id="3" tvg-logo="http://192.168.37.2/uploads/bein3.png",BEIN SPORTS 3HD
+http://tv.neon-iq.com/Sport3/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 4HD" channel-id="4" tvg-logo="http://192.168.37.2/uploads/bein4.png",BEIN SPORTS 4HD
+http://tv.neon-iq.com/Sport4/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 5HD" channel-id="5" tvg-logo="http://192.168.37.2/uploads/bein5.png",BEIN SPORTS 5HD
+http://tv.neon-iq.com/Sport5/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 6HD" channel-id="5" tvg-logo="http://192.168.37.2/uploads/bein6.png",BEIN SPORTS 6HD
+http://tv.neon-iq.com/Sport6/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 7HD" channel-id="5" tvg-logo="http://192.168.37.2/uploads/bein7.png",BEIN SPORTS 7HD
+http://tv.neon-iq.com/Sport7/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 8HD" channel-id="5" tvg-logo="http://192.168.37.2/uploads/bein8.png",BEIN SPORTS 8HD
+http://tv.neon-iq.com/Sport8/index.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 9HD" channel-id="5" tvg-logo="http://192.168.37.2/uploads/bein9.png",BEIN SPORTS 9HD
+http://tv.neon-iq.com/Sport9/index.m3u8
